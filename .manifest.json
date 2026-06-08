@@ -21,11 +21,11 @@
       "tab_background_text_incognito_inactive": @@COMMENT@@,
       "tab_text": @@FOREGROUND@@,
       "toolbar": @@SURFACE@@,
-      "toolbar_button_icon": @@GREEN@@,
-      "omnibox_text": @@CYAN@@,
+      "toolbar_button_icon": @@ICON_ACCENT@@,
+      "omnibox_text": @@FOREGROUND@@,
       "omnibox_background": @@BACKGROUND@@,
       "ntp_background": @@SURFACE@@,
-      "ntp_link": @@CYAN@@,
+      "ntp_link": @@TEXT_ACCENT@@,
       "ntp_text": @@FOREGROUND@@,
       "button_background": @@BACKGROUND@@
     }
