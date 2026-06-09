@@ -22,3 +22,11 @@ Main Theme repo can be found [here](https://github.com/eldritch-theme/eldritch)
     <summary>🌅 Dusk (Light)</summary>
     <img src=".github/screenshots/dusk.webp" alt="Dusk"/>
 </details>
+
+### Installation
+
+Install your preferred variant from the store:
+
+- [🦑 Cthulhu (Default)](https://chromewebstore.google.com/detail/eldritch-chrome-theme-cth/mgleijmpbofdlmahnmjgdaidghiihgia)
+- [🌀 Abyss (Darker)](https://chromewebstore.google.com/detail/eldritch-chrome-theme-aby/anjfmaeobhollmbdgphdmhaaahhkgifi)
+- [🌅 Dusk (Light)](https://chromewebstore.google.com/detail/eldritch-chrome-theme-dus/odilejdpbbddflekimnikoeceonkomgd)
