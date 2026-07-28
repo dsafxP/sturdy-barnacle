@@ -1,2 +1,5 @@
 themes/**/manifest.json
 **.pak
+/themes/abyss.zip
+/themes/cthulhu.zip
+/themes/dusk.zip

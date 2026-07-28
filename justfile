@@ -39,5 +39,11 @@ write:
         "[30, 32, 41]"    "[91, 115, 220]" \
         "[138, 105, 247]"  "[91, 115, 220]"
 
+    # Package for Chrome Web Store upload
+    rm -f themes/*.zip
+    for dir in themes/*/; do \
+        zip -r "themes/$(basename "$dir").zip" "$dir"; \
+    done
+
 optimize:
     oxipng --opt max --alpha --strip all --recursive themes
